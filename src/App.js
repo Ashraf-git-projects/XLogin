@@ -23,7 +23,7 @@ function App() {
       <h1>Login Page</h1>
       {isSubmitted ? (
         <div>
-        <p>Welcome , {userName}</p>
+        <p>Welcome, {userName}</p>
         <p className="success">LogIn Successfull</p>
         </div>
       ) : (
